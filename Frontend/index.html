@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Lista de Tarefas</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <main class="container">
+    <h1>Lista de Tarefas</h1>
+
+    <form id="task-form">
+      <input
+        id="task-input"
+        type="text"
+        placeholder="Digite a tarefa..."
+        aria-label="Nova tarefa"
+        autocomplete="off"
+        required
+      />
+      <button id="add-btn" type="submit">Adicionar</button>
+    </form>
+
+    <div class="controls">
+      <div class="filters">
+        <button data-filter="all" class="filter active">Todas</button>
+        <button data-filter="pending" class="filter">Pendentes</button>
+        <button data-filter="done" class="filter">Concluídas</button>
+      </div>
+      <button id="theme-toggle" class="secondary">Tema claro/escuro</button>
+    </div>
+
+    <ul id="task-list" aria-live="polite"></ul>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
